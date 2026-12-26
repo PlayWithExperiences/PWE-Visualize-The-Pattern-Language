@@ -1,9 +1,9 @@
-import {prepareWorldComparison} from './comparison.js?v=f839e046c358';
-import {createWalk} from '../walk.js?v=f839e046c358';
-import {buildWorld} from './index.js?v=f839e046c358';
-import {projectMarker} from './navigation.js?v=f839e046c358';
-import {EYE_HEIGHT,floorHeight} from '../walk-physics.js?v=f839e046c358';
-import {normalizeSun,formatHour} from '../sun.js?v=f839e046c358';
+import {prepareWorldComparison} from './comparison.js?v=769e0cc61305';
+import {createWalk} from '../walk.js?v=769e0cc61305';
+import {buildWorld} from './index.js?v=769e0cc61305';
+import {projectMarker} from './navigation.js?v=769e0cc61305';
+import {EYE_HEIGHT,floorHeight} from '../walk-physics.js?v=769e0cc61305';
+import {normalizeSun,formatHour} from '../sun.js?v=769e0cc61305';
 const $=s=>document.querySelector(s);
 export function createWorldViewer({onSun,onCamera,onSelect,onTitle,onCutaway,onEmphasis,onError}){
  let scene=null,focus=0,lastKey='',currentState=null,engine=null,mode='free',speed=1,visible=false,lost=false;

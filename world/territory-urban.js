@@ -1,5 +1,5 @@
-import {palette as P} from './primitives.js?v=f839e046c358';
-import {kit} from './territory.js?v=f839e046c358';
+import {palette as P} from './primitives.js?v=769e0cc61305';
+import {kit} from './territory.js?v=769e0cc61305';
 export function buildUrbanPattern(ctx){const {w,id,x,y,box,path,room,house,tree,bench,table,pergola,slab,gate,station,garden}=kit(ctx);
  switch(id){
  case 1: // Separate civic centres linked across a permeable natural boundary.

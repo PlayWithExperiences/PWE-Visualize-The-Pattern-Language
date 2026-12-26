@@ -1,5 +1,5 @@
-import {buildWorld} from './index.js?v=f839e046c358';
-import {worldGeometryBounds} from './navigation.js?v=f839e046c358';
+import {buildWorld} from './index.js?v=769e0cc61305';
+import {worldGeometryBounds} from './navigation.js?v=769e0cc61305';
 // Camera and cutaway are viewing choices, not design differences.
 export function prepareWorldComparison(key,current,saved){
  const scenes=[current,saved].map(s=>buildWorld(key,s.ids,s.sun));

@@ -1,6 +1,6 @@
-import {buildRooms} from './detail-room.js?v=f839e046c358';
-import {buildConstruction} from './detail-construction.js?v=f839e046c358';
-import {buildFinish} from './detail-finish.js?v=f839e046c358';
+import {buildRooms} from './detail-room.js?v=769e0cc61305';
+import {buildConstruction} from './detail-construction.js?v=769e0cc61305';
+import {buildFinish} from './detail-finish.js?v=769e0cc61305';
 
 export function buildDetail(key,ids=[]){
  if(key==='room')return buildRooms(ids);

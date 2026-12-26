@@ -1,4 +1,4 @@
-import {colors as C,gateway,route} from './primitives.js?v=f839e046c358';
+import {colors as C,gateway,route} from './primitives.js?v=769e0cc61305';
 export function region(d){
  const H=id=>d.has(id);
  d.rect(55,75,890,490,C.land);d.text(500,45,'区域 · 聚落、土地与公共联系',0,19);

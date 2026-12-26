@@ -1,6 +1,6 @@
-import {World,palette as p} from './primitives.js?v=f839e046c358';
-import {share} from './building-common.js?v=f839e046c358';
-import {chairFacing} from './detail-furniture.js?v=f839e046c358';
+import {World,palette as p} from './primitives.js?v=769e0cc61305';
+import {share} from './building-common.js?v=769e0cc61305';
+import {chairFacing} from './detail-furniture.js?v=769e0cc61305';
 
 // Shared home: public south rooms, private north rooms, a clear central route.
 export function buildRooms(ids){

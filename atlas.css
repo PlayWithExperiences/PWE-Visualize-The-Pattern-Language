@@ -23,3 +23,10 @@
 #world-panel:fullscreen.ui-hidden .world-stage{min-height:0}
 #world-sun{max-height:calc(100% - 20px);overflow:auto}
 @media(max-width:720px){#world-panel:fullscreen .world-toolbar{left:6px;right:6px;top:6px;max-height:32dvh}#world-panel:fullscreen #world-sun{top:34dvh;max-height:45dvh}#world-panel:fullscreen .world-bottom{bottom:6px;right:6px;max-width:55%}#world-panel:fullscreen #world-location{display:none}}
+/* PWE V5-Bold responsive sub-brand lockup */
+.brand.pwe-subbrand{display:inline-flex;align-items:center;gap:0;white-space:nowrap;flex:none;font-size:16px}
+.pwe-subbrand-mark{height:28px;width:auto;display:block;flex:none}
+.pwe-subbrand-parent{margin-left:8px;font-size:15px;font-weight:700;letter-spacing:.04em;line-height:1}
+.pwe-subbrand-sep{display:inline-block;width:1px;height:17px;margin:0 12px;background:var(--line);flex:none}
+.pwe-subbrand-name{font-size:16px;font-weight:600;line-height:1}
+@media(max-width:640px){.pwe-subbrand-parent{display:none}.pwe-subbrand-mark{height:24px}.pwe-subbrand-sep{height:15px;margin:0 8px}.pwe-subbrand-name{font-size:15px}}
