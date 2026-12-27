@@ -1,9 +1,9 @@
-import {composeLocal,composeInstitution} from './territory-shared.js?v=0baf150069a5';
-import {composeTerritory} from './territory-composition.js?v=0baf150069a5';
-import {World,palette as P} from './primitives.js?v=0baf150069a5';
-import {buildUrbanPattern} from './territory-urban.js?v=0baf150069a5';
-import {buildLocalPattern} from './territory-local.js?v=0baf150069a5';
-import {buildInstitutionPattern} from './territory-institution.js?v=0baf150069a5';
+import {composeLocal,composeInstitution} from './territory-shared.js?v=c3e3689ea6ba';
+import {composeTerritory} from './territory-composition.js?v=c3e3689ea6ba';
+import {World,palette as P} from './primitives.js?v=c3e3689ea6ba';
+import {buildUrbanPattern} from './territory-urban.js?v=c3e3689ea6ba';
+import {buildLocalPattern} from './territory-local.js?v=c3e3689ea6ba';
+import {buildInstitutionPattern} from './territory-institution.js?v=c3e3689ea6ba';
 const ranges={region:[1,7],city:[8,29],neighborhood:[30,74],institution:[75,94]};
 // Public facilities occupy stable sites; residential, mobility and workgroup
 // modifiers act on shared domains through the composition modules.

@@ -1,10 +1,10 @@
-import {resolveBoxSurfaces} from './world/render-surfaces.js?v=0baf150069a5';
-import {worldOverview,safeSpawn,observationPose,reconcilePerson} from './world/navigation.js?v=0baf150069a5';
-import {EYE_HEIGHT,floorHeight,canStand,entryPose,movePlayer} from './walk-physics.js?v=0baf150069a5';
-import {multiply,vertexSource,fragmentSource,createSunlight} from './lighting.js?v=0baf150069a5';
-import {normalizeSun,advanceSun,sampleSun} from './sun.js?v=0baf150069a5';
-import {overviewPose,moveFree} from './free-camera.js?v=0baf150069a5';
-import {createRenderBuffers,emphasizedColor} from './render-buffers.js?v=0baf150069a5';
+import {resolveBoxSurfaces} from './world/render-surfaces.js?v=c3e3689ea6ba';
+import {worldOverview,safeSpawn,observationPose,reconcilePerson} from './world/navigation.js?v=c3e3689ea6ba';
+import {EYE_HEIGHT,floorHeight,canStand,entryPose,movePlayer} from './walk-physics.js?v=c3e3689ea6ba';
+import {multiply,vertexSource,fragmentSource,createSunlight} from './lighting.js?v=c3e3689ea6ba';
+import {normalizeSun,advanceSun,sampleSun} from './sun.js?v=c3e3689ea6ba';
+import {overviewPose,moveFree} from './free-camera.js?v=c3e3689ea6ba';
+import {createRenderBuffers,emphasizedColor} from './render-buffers.js?v=c3e3689ea6ba';
 const dot=(a,b)=>a.reduce((s,n,i)=>s+n*b[i],0);
 const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
 const unit=a=>{const n=Math.hypot(...a);return a.map(v=>v/n);};

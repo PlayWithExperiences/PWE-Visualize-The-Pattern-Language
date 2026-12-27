@@ -1,5 +1,5 @@
-import {World,palette as p} from './primitives.js?v=0baf150069a5';
-import {chairFacing} from './detail-furniture.js?v=0baf150069a5';
+import {World,palette as p} from './primitives.js?v=c3e3689ea6ba';
+import {chairFacing} from './detail-furniture.js?v=c3e3689ea6ba';
 
 function flower(w,x,y,z,id,color){
  w.beam([x,y,z],[x,y,z+.35],.014,p.plant,id);

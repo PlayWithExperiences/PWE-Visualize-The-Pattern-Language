@@ -1,4 +1,4 @@
-import {floorHeight} from '../walk-physics.js?v=0baf150069a5';
+import {floorHeight} from '../walk-physics.js?v=c3e3689ea6ba';
 // Authored path centrelines are tested with a 0.6 m clear corridor. This is
 // traversal evidence, not an accessibility/vehicle turning compliance claim.
 export function segmentBoxDistanceSquared(a,b,box){

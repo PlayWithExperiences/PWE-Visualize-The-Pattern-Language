@@ -1,7 +1,8 @@
-import {buildScene} from './model.js?v=0baf150069a5';
+import {buildScene} from './model.js?v=c3e3689ea6ba';
+import {trContent} from './i18n-content.js?v=c3e3689ea6ba';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shade=(hex,k)=>'#'+hex.slice(1).match(/../g).map(c=>Math.min(255,Math.max(0,Math.round(parseInt(c,16)*k))).toString(16).padStart(2,'0')).join('');
-export function renderScene(state,{angle=-35,plan=false,cutaway=true,focus=0,labels=true}={}){
+export function renderScene(state,{angle=-35,plan=false,cutaway=true,focus=0,labels=true,lang='zh'}={}){
  const scene=buildScene(state), rad=angle*Math.PI/180;
  const project=(x,y,z)=>{
   const a=x*Math.cos(rad)-y*Math.sin(rad), b=x*Math.sin(rad)+y*Math.cos(rad);
@@ -28,6 +29,8 @@ export function renderScene(state,{angle=-35,plan=false,cutaway=true,focus=0,lab
  const all=faces.flatMap(f=>f.pts), minX=Math.min(...all.map(p=>p[0]))-1,maxX=Math.max(...all.map(p=>p[0]))+1,minY=Math.min(...all.map(p=>p[1]))-1,maxY=Math.max(...all.map(p=>p[1]))+1;
  const viewBox=`${minX} ${minY} ${maxX-minX} ${maxY-minY}`;
  const polygons=faces.map(f=>`<polygon points="${f.pts.map(p=>p.slice(0,2).join(',')).join(' ')}" fill="${f.color}" stroke="${focus&&f.pattern===focus?'#bd5f35':'#747362'}" stroke-width="${focus&&f.pattern===focus?.045:.012}" opacity="${f.kind==='ceiling-panel'?.4:f.kind==='window'?.68:(focus&&f.pattern&&f.pattern!==focus?.7:1)}"/>`).join('');
- const labelText=labels?scene.labels.map(l=>{const p=project(l.x,l.y,l.z);return `<text x="${p[0]}" y="${p[1]}" text-anchor="middle" font-size=".32" fill="#42544c" paint-order="stroke" stroke="#f2efe6" stroke-width=".1">${esc(l.text)}</text>`;}).join(''):'';
- return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" role="img" aria-label="${plan?'平面图':'可旋转的轴测建筑模型'}：${scene.metrics.selected}个模式，室内示意面积${scene.metrics.indoorArea}平方米"><title>小住宅与庭院 · ${plan?'平面':'轴测'}示意</title>${polygons}${labelText}</svg>`;
+ const labelText=labels?scene.labels.map(l=>{const p=project(l.x,l.y,l.z);return `<text x="${p[0]}" y="${p[1]}" text-anchor="middle" font-size=".32" fill="#42544c" paint-order="stroke" stroke="#f2efe6" stroke-width=".1">${esc(trContent(l.text,lang))}</text>`;}).join(''):'';
+ const aria=lang==='en'?`${plan?'Plan view':'Rotatable axonometric house model'}: ${scene.metrics.selected} active patterns, estimated indoor area ${scene.metrics.indoorArea} sq m`:`${plan?'平面图':'可旋转的轴测建筑模型'}：${scene.metrics.selected}个模式，室内示意面积${scene.metrics.indoorArea}平方米`;
+ const title=lang==='en'?`Small House & Courtyard · ${plan?'Plan':'Axonometric'} Study`:`小住宅与庭院 · ${plan?'平面':'轴测'}示意`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" role="img" aria-label="${esc(aria)}"><title>${esc(title)}</title>${polygons}${labelText}</svg>`;
 }

@@ -1,4 +1,4 @@
-import {colors as C,pane,route} from './primitives.js?v=0baf150069a5';
+import {colors as C,pane,route} from './primitives.js?v=c3e3689ea6ba';
 export function construction(d){
  const H=id=>d.has(id);d.text(500,32,'构造剖面 · 原书体系的概念图解',0,19);d.text(500,55,'不含荷载、材料性能、节点尺寸或工程验算',0,11);
  d.rect(60,495,880,95,C.land);d.line(65,495,935,495,0,{width:3});

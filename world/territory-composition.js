@@ -1,5 +1,5 @@
-import {World,palette as P} from './primitives.js?v=0baf150069a5';
-import {buildUrbanPattern} from './territory-urban.js?v=0baf150069a5';
+import {World,palette as P} from './primitives.js?v=c3e3689ea6ba';
+import {buildUrbanPattern} from './territory-urban.js?v=c3e3689ea6ba';
 const bounds={region:[1,7],city:[8,29]};
 export function composeTerritory(key,requested){
  const [lo,hi]=bounds[key],ids=[...new Set(requested)].filter(id=>id>=lo&&id<=hi).sort((a,b)=>a-b);

@@ -1,4 +1,4 @@
-import {canStand,floorHeight,EYE_HEIGHT} from '../walk-physics.js?v=0baf150069a5';
+import {canStand,floorHeight,EYE_HEIGHT} from '../walk-physics.js?v=c3e3689ea6ba';
 export function worldGeometryBounds(scene){
  // Frame active spatial content instead of empty reserved parcels or a full ground tile.
  const owned=b=>b.pattern>0||b.patterns?.length;

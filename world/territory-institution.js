@@ -1,5 +1,5 @@
-import {palette as P} from './primitives.js?v=0baf150069a5';
-import {kit} from './territory.js?v=0baf150069a5';
+import {palette as P} from './primitives.js?v=c3e3689ea6ba';
+import {kit} from './territory.js?v=c3e3689ea6ba';
 export function buildInstitutionPattern(ctx){const {w,id,x,y,box,path,room,house,tree,bench,table,pergola,slab,gate,station,garden}=kit(ctx);
  const bed=(a,b)=>w.bed(x+a,y+b,id);
  const chairs=(a,b,count=3)=>{for(let n=0;n<count;n++)w.chair(x+a+n*1.2,y+b,id);};

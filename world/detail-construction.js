@@ -1,6 +1,6 @@
-import {World,palette as p} from './primitives.js?v=0baf150069a5';
-import {share} from './building-common.js?v=0baf150069a5';
-import {partitionFloorFinish} from './detail-furniture.js?v=0baf150069a5';
+import {World,palette as p} from './primitives.js?v=c3e3689ea6ba';
+import {share} from './building-common.js?v=c3e3689ea6ba';
+import {partitionFloorFinish} from './detail-furniture.js?v=c3e3689ea6ba';
 
 function vault(w,x,y,width,depth,z,rise,id,kind='vault'){
  const count=18,point=(i,yy)=>[x+width*i/count,yy,z+rise*Math.sin(Math.PI*i/count)];
